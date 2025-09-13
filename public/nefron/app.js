@@ -181,6 +181,10 @@ function takeCommand(transcript) {
     window.open("https://www.instagram.com/accounts/login/?hl=en");
     speak("As you say sir");
   }
+  else if (transcript.includes("pizza")||transcript.includes("Domino's")){
+    window.open("https://www.dominos.com/");
+    speak("lets have some good pizza Sir");
+  }
   else if (transcript.includes("chat GPT") || transcript.includes("gpt")) {
     window.open("https://chatgpt.com/");
     speak("Sure Sir");
